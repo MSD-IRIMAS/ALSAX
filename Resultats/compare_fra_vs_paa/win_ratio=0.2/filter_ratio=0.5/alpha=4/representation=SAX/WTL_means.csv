@@ -1,0 +1,3 @@
+method,representation,win_ratio,filter_ratio,alpha,n_datasets,SAX_accuracy_mean,SAX_f1_macro_mean,SAX_precision_macro_mean,SAX_recall_macro_mean,SAX_balanced_accuracy_mean
+fra,SAX,0.2,0.5,4,128,0.5589439373048586,0.5245099444871488,0.5787658141630637,0.557975031095197,0.557975031095197
+paa,SAX,0.2,0.5,4,128,0.5638351307143785,0.5286210538368576,0.5829146538106859,0.5659404794160674,0.5659404794160674

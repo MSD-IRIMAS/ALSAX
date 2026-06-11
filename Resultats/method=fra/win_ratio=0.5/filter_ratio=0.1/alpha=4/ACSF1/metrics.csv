@@ -1,0 +1,2 @@
+ALSAX_accuracy,ALSAX_f1_macro,ALSAX_precision_macro,ALSAX_recall_macro,ALSAX_balanced_accuracy,SAX_accuracy,SAX_f1_macro,SAX_precision_macro,SAX_recall_macro,SAX_balanced_accuracy
+0.27,0.23025784157363108,0.3465079365079365,0.27,0.27,0.33,0.3213453866395043,0.5520682302771855,0.33,0.33

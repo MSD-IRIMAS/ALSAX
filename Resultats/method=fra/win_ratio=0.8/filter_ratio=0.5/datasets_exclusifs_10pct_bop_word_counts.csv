@@ -1,0 +1,15 @@
+dataset,model,bop_word_count,status,model_path
+CricketX,SAX,11460,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/CricketX/SAXVSM.pkl
+CricketX,ALSAX,23782,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/CricketX/ALSAXVSM.pkl
+CricketY,SAX,11807,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/CricketY/SAXVSM.pkl
+CricketY,ALSAX,23784,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/CricketY/ALSAXVSM.pkl
+FiftyWords,SAX,12865,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/FiftyWords/SAXVSM.pkl
+FiftyWords,ALSAX,24728,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/FiftyWords/ALSAXVSM.pkl
+GestureMidAirD1,SAX,4656,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/GestureMidAirD1/SAXVSM.pkl
+GestureMidAirD1,ALSAX,90,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/GestureMidAirD1/ALSAXVSM.pkl
+GestureMidAirD2,SAX,4549,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/GestureMidAirD2/SAXVSM.pkl
+GestureMidAirD2,ALSAX,73,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/GestureMidAirD2/ALSAXVSM.pkl
+GestureMidAirD3,SAX,4753,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/GestureMidAirD3/SAXVSM.pkl
+GestureMidAirD3,ALSAX,73,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/GestureMidAirD3/ALSAXVSM.pkl
+PigAirwayPressure,SAX,16389,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/PigAirwayPressure/SAXVSM.pkl
+PigAirwayPressure,ALSAX,1437,ok,/home/dporcher/Documents/Neuro-Symbolic-x-Time-Series/Empirical_SAX/saved_models/method=fra/win_ratio=0.8/filter_ratio=0.5/alpha=4/PigAirwayPressure/ALSAXVSM.pkl

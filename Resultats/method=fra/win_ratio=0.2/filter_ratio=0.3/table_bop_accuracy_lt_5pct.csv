@@ -1,0 +1,7 @@
+dataset,sax_accuracy,alsax_accuracy,accuracy_diff_abs,accuracy_diff_pct_points,winner,winner_accuracy,loser,loser_accuracy,sax_bop_word_count,alsax_bop_word_count,winner_bop_word_count,loser_bop_word_count,sax_lt_5pct,alsax_lt_5pct,sax_lt_10pct,alsax_lt_10pct
+GestureMidAirD2,0.376923,0.038462,0.338462,33.85,SAX,0.376923,ALSAX,0.038462,31783,280,31783,280,0,1,0,1
+GestureMidAirD3,0.215385,0.007692,0.207692,20.77,SAX,0.215385,ALSAX,0.007692,34240,252,34240,252,0,1,0,1
+Phoneme,0.046414,0.029008,0.017405,1.74,SAX,0.046414,ALSAX,0.029008,121553,175665,121553,175665,1,1,1,1
+PigAirwayPressure,0.586538,0.048077,0.538462,53.85,SAX,0.586538,ALSAX,0.048077,58879,23484,58879,23484,0,1,0,1
+PigArtPressure,0.918269,0.019231,0.899038,89.90,SAX,0.918269,ALSAX,0.019231,75248,317,75248,317,0,1,0,1
+PigCVP,0.567308,0.024038,0.543269,54.33,SAX,0.567308,ALSAX,0.024038,98263,7825,98263,7825,0,1,0,1

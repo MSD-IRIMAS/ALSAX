@@ -1,0 +1,8 @@
+dataset,present_in,n_train,n_test,n_total,series_length,n_classes
+CricketX,ALSAX_only,390,390,780,300,12
+CricketY,ALSAX_only,390,390,780,300,12
+FiftyWords,ALSAX_only,450,455,905,270,50
+GestureMidAirD1,ALSAX_only,208,130,338,360,26
+GestureMidAirD2,ALSAX_only,208,130,338,360,26
+GestureMidAirD3,ALSAX_only,208,130,338,360,26
+PigAirwayPressure,ALSAX_only,104,208,312,2000,52

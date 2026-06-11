@@ -1,0 +1,6 @@
+dataset,sax_accuracy,alsax_accuracy,accuracy_diff_abs,accuracy_diff_pct_points,winner,winner_accuracy,loser,loser_accuracy,sax_bop_word_count,alsax_bop_word_count,winner_bop_word_count,loser_bop_word_count
+DodgerLoopWeekend,0.730159,0.269841,0.460317,46.03,SAX,0.730159,ALSAX,0.269841,693,9,693,9
+Chinatown,0.699708,0.274052,0.425656,42.57,SAX,0.699708,ALSAX,0.274052,10,6,10,6
+GunPointOldVersusYoung,0.882540,0.476190,0.406349,40.63,SAX,0.882540,ALSAX,0.476190,1183,31,1183,31
+GunPointAgeSpan,0.860759,0.493671,0.367089,36.71,SAX,0.860759,ALSAX,0.493671,1210,31,1210,31
+GunPointMaleVersusFemale,0.889241,0.525316,0.363924,36.39,SAX,0.889241,ALSAX,0.525316,1184,30,1184,30

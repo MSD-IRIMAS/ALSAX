@@ -1,0 +1,5 @@
+dataset,sax_accuracy,alsax_accuracy,accuracy_diff_abs,accuracy_diff_pct_points,winner,winner_accuracy,loser,loser_accuracy,sax_bop_word_count,alsax_bop_word_count,winner_bop_word_count,loser_bop_word_count
+PigArtPressure,0.855769,0.019231,0.836538,83.65,SAX,0.855769,ALSAX,0.019231,86725,317,86725,317
+PigAirwayPressure,0.504808,0.043269,0.461538,46.15,SAX,0.504808,ALSAX,0.043269,65049,18390,65049,18390
+OSULeaf,0.702479,0.285124,0.417355,41.74,SAX,0.702479,ALSAX,0.285124,33392,68364,33392,68364
+Rock,0.560000,0.160000,0.400000,40.00,SAX,0.560000,ALSAX,0.160000,19018,2315,19018,2315
