@@ -39,8 +39,9 @@ class ALSAX:
     dataset: if True, process a dataset of time series; if False, process a single time series
     '''
     def __init__(self, Dataset,alphabet_size=10):
-        self.ecdf = ECDF(Dataset,alphabet_size)
-        self.breakpoints = self.ecdf.breakpoints
+        #self.ecdf = ECDF(Dataset,alphabet_size)
+        ecdf = ECDF(Dataset,alphabet_size)
+        self.breakpoints = ecdf.breakpoints
 
     def symbolic_representation(self, x):
         breakpoints = np.array(self.breakpoints)
